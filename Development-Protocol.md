@@ -40,7 +40,7 @@ Please use one of the following:
 * **chore**: Changes to the build process or auxiliary tools and libraries such as documentation
   generation
 
-**Sample App**: use: chore(sample)
+**Sample App**: use: ```chore(sample)```
 
 (JeroenVinke via Gitter) we should not use refactor/fix/feat in commit messages for the sample app as these show up in the generated CHANGELOG.md file. Just use chore(sample):. Only commit messages for changes to the plugin should contain refactor/fix/feat etc.
 #### Scope
